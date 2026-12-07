@@ -1,11 +1,18 @@
-<div align="center">
+# Nexus Traveller
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+![Status](https://img.shields.io/badge/status-pages_scaffold-334155?style=flat-square&logo=githubpages&logoColor=white)
 
-  <h1>Built with AI Studio</h2>
+This repository is a GitHub Pages scaffold for a project named Nexus Traveller. The current branch contains a starter README and a Jekyll deployment workflow, but no application source files.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Pages workflow
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+The workflow builds the repository root with Jekyll when changes are pushed to **main**. The repository's configured homepage URL has not been verified as a functioning app demo, so it is not presented as a live product preview here.
 
-</div>
+## Current status
+
+There is no app setup or usage command to document yet. Add the actual site source, local preview instructions, and screenshots before promoting the Pages URL as a demo.
+
+## License
+
+No license file is present in this repository. Add one before inviting reuse or redistribution.
+
